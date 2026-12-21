@@ -1,0 +1,20 @@
+title: browjure
+description: A browser as a display for a Clojure REPL.
+url: "https://browjure.org"
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# The demo is a recorded command stream replayed by committed JavaScript.
+# Jekyll copies it through untouched; nothing in it is a page.
+include:
+  - demo
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - AGENTS.md
+  - .claude
+  - .beads

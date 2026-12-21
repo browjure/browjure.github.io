@@ -1,0 +1,3 @@
+demo-now.png
+*.png
+!assets/**/*.png
