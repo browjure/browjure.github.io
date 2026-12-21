@@ -42,8 +42,6 @@ Each is a separate library that registers itself into the one above. Add the coo
 
 **[vega](https://github.com/browjure/browjure-vega).** [Vega and Vega-Lite](https://vega.github.io/vega-lite/), with layer constructors generated from the Vega-Lite schema.
 
-**[material-ui](https://github.com/browjure/browjure-material-ui).** Material-UI controls, for a page that needs to be driven as well as read.
-
 **[codemirror](https://github.com/browjure/browjure-codemirror).** A code editor component.
 
 **[luma](https://github.com/browjure/browjure-luma).** [luma.gl](https://luma.gl), the WebGL engine a custom layer would be written against.
@@ -51,6 +49,8 @@ Each is a separate library that registers itself into the one above. Add the coo
 **[d3](https://github.com/browjure/browjure-d3).** [D3](https://d3js.org) for everything the others do not cover.
 
 No npm. Every JavaScript dependency is declared with a global and a URL and loaded from a CDN, so a project using these installs nothing and needs no `yarn`.
+
+[browjure-material-ui](https://github.com/browjure/browjure-material-ui) is retired: Material-UI v4 calls `ReactDOM.findDOMNode`, which React 19 removed. It still works against browjure 0.2.x and earlier.
 
 ## See it
 
