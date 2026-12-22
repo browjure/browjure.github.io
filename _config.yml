@@ -11,6 +11,7 @@ kramdown:
 # Jekyll copies it through untouched; nothing in it is a page.
 include:
   - demo
+  - demo-three
 
 exclude:
   - README.md
