@@ -13,13 +13,13 @@ org.browjure.sablono.base.sci_bindings = new cljs.core.PersistentArrayMap(null, 
 org.browjure.sablono.base.make_component = (function org$browjure$sablono$base$make_component(material_component_fn){
 return hx.react.f(sci.core.eval_string.cljs$core$IFn$_invoke$arity$2(cljs.core.pr_str.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([material_component_fn], 0)),new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"bindings","bindings",1271397192),org.browjure.sablono.base.sci_bindings,new cljs.core.Keyword(null,"classes","classes",2037804510),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"allow","allow",-1857325745),new cljs.core.Keyword(null,"all","all",892129742)], null)], null)));
 });
-org.browjure.sablono.base.handler = (function org$browjure$sablono$base$handler(p__66699){
-var map__66700 = p__66699;
-var map__66700__$1 = cljs.core.__destructure_map(map__66700);
-var command = map__66700__$1;
-var id = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__66700__$1,new cljs.core.Keyword(null,"id","id",-1388402092));
-var type = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__66700__$1,new cljs.core.Keyword(null,"type","type",1174270348));
-var payload = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__66700__$1,new cljs.core.Keyword(null,"payload","payload",-383036092));
+org.browjure.sablono.base.handler = (function org$browjure$sablono$base$handler(p__49757){
+var map__49758 = p__49757;
+var map__49758__$1 = cljs.core.__destructure_map(map__49758);
+var command = map__49758__$1;
+var id = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49758__$1,new cljs.core.Keyword(null,"id","id",-1388402092));
+var type = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49758__$1,new cljs.core.Keyword(null,"type","type",1174270348));
+var payload = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49758__$1,new cljs.core.Keyword(null,"payload","payload",-383036092));
 console.log("sablono base handler",command);
 
 return org.browjure.state.render_into(sablono.interpreter.interpret(payload),document.getElementById("app"));

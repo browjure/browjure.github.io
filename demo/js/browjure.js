@@ -308,5 +308,5 @@ import "./cljs-runtime/sablono.interpreter.js";
 SHADOW_ENV.setLoaded("sablono.interpreter.js");
 import "./cljs-runtime/shadow.module.browjure.append.js";
 SHADOW_ENV.setLoaded("shadow.module.browjure.append.js");
-
+export let loadCommands = org.browjure.base.load_commands_BANG_;
 

@@ -14,12 +14,12 @@ var dataset = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(org
 var controls = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(org.browjure.state.registry),cljs.core.conj.cljs$core$IFn$_invoke$arity$2(ident,new cljs.core.Keyword("dataset","controls","dataset/controls",-1981558636)));
 var keyz = cljs.core.keys(controls);
 var valz = cljs.core.map.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"subject","subject",-1411880451),cljs.core.vals(controls));
-var deps = cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__62347){
-var vec__62348 = p__62347;
-var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62348,(0),null);
-var vec__62351 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62348,(1),null);
-var dataset__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62351,(0),null);
-var attribute = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62351,(1),null);
+var deps = cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__49629){
+var vec__49630 = p__49629;
+var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49630,(0),null);
+var vec__49633 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49630,(1),null);
+var dataset__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49633,(0),null);
+var attribute = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49633,(1),null);
 var dep_path = cljs.core.concat.cljs$core$IFn$_invoke$arity$variadic(new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword("dataset","id","dataset/id",1129473468),dataset__$1], null),(cljs.core.truth_(attribute)?new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword("dataset","controls","dataset/controls",-1981558636),attribute], null):null),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"subject","subject",-1411880451)], null)], 0));
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [k,cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(org.browjure.state.registry),dep_path)], null);
 }),new cljs.core.Keyword("dataset","dependencies","dataset/dependencies",2019679717).cljs$core$IFn$_invoke$arity$1(dataset)));
@@ -43,9 +43,9 @@ return cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(org.browju
 });
 org.browjure.state.use_path_sub = (function org$browjure$state$use_path_sub(path,init_value){
 var subject = org.browjure.state.get_or_create_subject(path,init_value);
-var vec__62368 = shadow.esm.esm_import$esm_https_$$esm_sh$react$19_2_4.useState(init_value);
-var state = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62368,(0),null);
-var set_state = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62368,(1),null);
+var vec__49636 = shadow.esm.esm_import$esm_https_$$esm_sh$react$19_2_4.useState(init_value);
+var state = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49636,(0),null);
+var set_state = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49636,(1),null);
 shadow.esm.esm_import$esm_https_$$esm_sh$react$19_2_4.useEffect((function (){
 subject.subscribe(set_state);
 
@@ -59,18 +59,18 @@ return state;
 org.browjure.state.set_path_value = (function org$browjure$state$set_path_value(path,value){
 return org.browjure.state.get_or_create_subject(path,value).next(value);
 });
-org.browjure.state.use_combined_sub = (function org$browjure$state$use_combined_sub(p__62375){
-var map__62376 = p__62375;
-var map__62376__$1 = cljs.core.__destructure_map(map__62376);
-var deps = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__62376__$1,new cljs.core.Keyword(null,"deps","deps",1883360319));
-var reduce_fn = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__62376__$1,new cljs.core.Keyword(null,"reduce-fn","reduce-fn",1170414925));
-var init_value = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__62376__$1,new cljs.core.Keyword(null,"init-value","init-value",-374892331));
-var path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__62376__$1,new cljs.core.Keyword(null,"path","path",-188191168));
+org.browjure.state.use_combined_sub = (function org$browjure$state$use_combined_sub(p__49639){
+var map__49640 = p__49639;
+var map__49640__$1 = cljs.core.__destructure_map(map__49640);
+var deps = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49640__$1,new cljs.core.Keyword(null,"deps","deps",1883360319));
+var reduce_fn = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49640__$1,new cljs.core.Keyword(null,"reduce-fn","reduce-fn",1170414925));
+var init_value = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49640__$1,new cljs.core.Keyword(null,"init-value","init-value",-374892331));
+var path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49640__$1,new cljs.core.Keyword(null,"path","path",-188191168));
 var value = org.browjure.state.use_path_sub(path,init_value);
-var dep_subjects = cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__62377){
-var vec__62378 = p__62377;
-var dep_name = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62378,(0),null);
-var dep_path = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62378,(1),null);
+var dep_subjects = cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__49641){
+var vec__49642 = p__49641;
+var dep_name = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49642,(0),null);
+var dep_path = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49642,(1),null);
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [dep_name,org.browjure.state.get_or_create_subject(dep_path,null)], null);
 }),deps));
 var latest_combinations = shadow.esm.esm_import$esm_https_$$esm_sh$rxjs$7_8_2.combineLatest(cljs.core.to_array(cljs.core.vals(dep_subjects))).pipe(shadow.esm.esm_import$esm_https_$$esm_sh$rxjs$7_8_2$operators.map((function (new_vals){
@@ -138,10 +138,10 @@ return root;
  *   what happened and the root stays usable for the next render.
  */
 org.browjure.state.clear_into = (function org$browjure$state$clear_into(node){
-var temp__5825__auto___62429 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(org.browjure.state.react_roots),node);
-if(cljs.core.truth_(temp__5825__auto___62429)){
-var root_62430 = temp__5825__auto___62429;
-root_62430.render(null);
+var temp__5825__auto___49653 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(org.browjure.state.react_roots),node);
+if(cljs.core.truth_(temp__5825__auto___49653)){
+var root_49654 = temp__5825__auto___49653;
+root_49654.render(null);
 } else {
 }
 
@@ -163,10 +163,10 @@ return node;
 org.browjure.state.sci_opts = (function org$browjure$state$sci_opts(bindings){
 var qualified = cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.namespace,cljs.core.key),bindings);
 var plain = cljs.core.remove.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.namespace,cljs.core.key),bindings);
-return new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"bindings","bindings",1271397192),cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,plain),new cljs.core.Keyword(null,"namespaces","namespaces",-1444157469),cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (acc,p__62399){
-var vec__62400 = p__62399;
-var sym = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62400,(0),null);
-var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__62400,(1),null);
+return new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"bindings","bindings",1271397192),cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,plain),new cljs.core.Keyword(null,"namespaces","namespaces",-1444157469),cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (acc,p__49645){
+var vec__49646 = p__49645;
+var sym = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49646,(0),null);
+var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__49646,(1),null);
 return cljs.core.update.cljs$core$IFn$_invoke$arity$5(acc,cljs.core.symbol.cljs$core$IFn$_invoke$arity$1(cljs.core.namespace(sym)),cljs.core.assoc,cljs.core.symbol.cljs$core$IFn$_invoke$arity$1(cljs.core.name(sym)),v);
 }),cljs.core.PersistentArrayMap.EMPTY,qualified),new cljs.core.Keyword(null,"classes","classes",2037804510),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"allow","allow",-1857325745),new cljs.core.Keyword(null,"all","all",892129742)], null)], null);
 });
@@ -178,10 +178,10 @@ org.browjure.state.sci_context = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(ne
  * The sci context for `bindings`, rebuilt only when they change.
  */
 org.browjure.state.base_context = (function org$browjure$state$base_context(bindings){
-var map__62411 = cljs.core.deref(org.browjure.state.sci_context);
-var map__62411__$1 = cljs.core.__destructure_map(map__62411);
-var key = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__62411__$1,new cljs.core.Keyword(null,"key","key",-1516042587));
-var ctx = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__62411__$1,new cljs.core.Keyword(null,"ctx","ctx",-493610118));
+var map__49649 = cljs.core.deref(org.browjure.state.sci_context);
+var map__49649__$1 = cljs.core.__destructure_map(map__49649);
+var key = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49649__$1,new cljs.core.Keyword(null,"key","key",-1516042587));
+var ctx = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__49649__$1,new cljs.core.Keyword(null,"ctx","ctx",-493610118));
 if(cljs.core.truth_((function (){var and__5160__auto__ = ctx;
 if(cljs.core.truth_(and__5160__auto__)){
 return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(key,bindings);
@@ -228,8 +228,8 @@ return ns_sym;
  *   arrive as values and the context keeps anything loaded into it.
  */
 org.browjure.state.compile = (function org$browjure$state$compile(var_args){
-var G__62420 = arguments.length;
-switch (G__62420) {
+var G__49651 = arguments.length;
+switch (G__49651) {
 case 2:
 return org.browjure.state.compile.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(arguments[(1)]));
 
@@ -249,11 +249,11 @@ return org.browjure.state.compile.cljs$core$IFn$_invoke$arity$3(form,bindings,nu
 }));
 
 (org.browjure.state.compile.cljs$core$IFn$_invoke$arity$3 = (function (form,bindings,data){
-var ctx = (function (){var G__62421 = org.browjure.state.base_context(bindings);
+var ctx = (function (){var G__49652 = org.browjure.state.base_context(bindings);
 if(cljs.core.seq(data)){
-return sci.core.merge_opts(G__62421,org.browjure.state.sci_opts(data));
+return sci.core.merge_opts(G__49652,org.browjure.state.sci_opts(data));
 } else {
-return G__62421;
+return G__49652;
 }
 })();
 return sci.core.eval_string_STAR_(ctx,cljs.core.pr_str.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([form], 0)));
